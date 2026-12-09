@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management | Joseph Science Hub</title>
+    <link rel="stylesheet" href="user-management.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>User Management</h1>
+        <p>Manage teachers, students and parents.</p>
+    </header>
+
+    <main class="management-container">
+
+        <section class="management-card">
+            <h2>Register a New User</h2>
+            <p>Invite a user to join Joseph Science Hub.</p>
+
+            <form id="userForm">
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+
+                <label for="role">Select Role</label>
+                <select id="role" required>
+                    <option value="">Choose a role</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="student">Student</option>
+                    <option value="parent">Parent/Guardian</option>
+                </select>
+
+                <button type="submit">Invite User</button>
+
+            </form>
+
+            <p id="statusMessage"></p>
+        </section>
+<!-- Registered Users Section -->
+        <section class="management-card users-list-card">
+            <h2>Registered Users</h2>
+            <p>View users registered on Joseph Science Hub.</p>
+
+            <div class="users-table-container">
+                <table id="usersTable">
+                    <thead>
+                        <tr>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                        <tr>
+                            <td colspan="3">Loading users...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    
+    </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="user-management.js"></script>
+</body>
+</html>

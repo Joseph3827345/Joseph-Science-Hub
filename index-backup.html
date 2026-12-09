@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width,initial-scale=1.0">
+      <title>Joseph Science Hub</title>
+
+       <!--CSS -->
+       <link rel="stylesheet" href="style.css">
+
+       <!-- Google Fonts -->
+       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+       <!--Icons-->
+       <link rel="stylesheet"
+       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+    
+
+        <!--Navigation-->
+        <nav class="nav-bar">
+            <div class="logo">
+                <img src="images/logo.png" alt="Joseph Science Hub logo showing stylized initials JSH above an open book, a beaker with blue liquid, a DNA helix, and an atom symbol; includes text JOSEPH SCIENCE HUB and tagline LEARN • EXPLORE • EXCEL; conveys a professional, energetic educational tone">
+                <span>Joseph Science Hub</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="physics.html">Physics</a></li>
+                <li><a href="#">Chemistry</a></li>
+                <li><a href="#">Biology</a></li>
+                <li><a href="#">Notes</a></li>
+                <li><a href="#">Videos</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+               <div class="jsh-search" id="jsh-search">
+                <form class="jsh-search-form" id="jsh-search-form" role="search">
+                  <span class="jsh-search-icon" aria-hidden="true"></span>
+                 
+                  <input type="search" id="jsh-search-input" placeholder="Search subjects,topics,notes..." aria-label="Search Joseph Science Hub" autocomplete="off" aria-controls="jsh-search-results">
+                  <button type="submit" class="jsh-search-submit" aria-label="Submit search">
+                    <span class="jsh-search-submit-icon" aria-hidden="true"><i class="fas fa-search"></i></span>
+                    </button>
+
+                </form>
+            
+                <div class="jsh-search-results" id="jsh-search-results" aria-live="polite" aria-atomic="true">
+                    
+               </div>
+                    </button>
+                </div>
+                
+            </div>
+            <div id="search-suggestions"class="search-suggestions"></div>
+
+           <!-- Professional CBC hamburger menu button -->
+<button class="jsh-menu-toggle"
+        id="jsh-menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="jsh-menu-panel">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<!-- Joseph Science Hub Full Navigation Menu -->
+<div class="jsh-menu-panel" id="jsh-menu-panel" hidden>
+
+    <div class="jsh-menu-header">
+        <div>
+            <h2>Explore Joseph Science Hub</h2>
+            <p>Your gateway to science and learning.</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="jsh-menu-link">
+        <i class="fas fa-house"></i>
+        <span>Home</span>
+        <i class="fas fa-chevron-right jsh-menu-arrow"></i>
+    </a>
+
+    <!-- Science Subjects -->
+    <button class="jsh-menu-accordion"
+            type="button"
+            aria-expanded="false"
+            aria-controls="jsh-subjects-submenu">
+        <i class="fas fa-atom"></i>
+        <span>Science Subjects</span>
+        <i class="fas fa-chevron-down jsh-accordion-arrow"></i>
+    </button>
+
+    <div class="jsh-submenu" id="jsh-subjects-submenu" hidden>
+        <a href="physics.html">Physics</a>
+        <a href="chemistry.html">Chemistry</a>
+        <a href="biology.html">Biology</a>
+    </div>
+
+    <!-- CBC Curriculum -->
+    <button class="jsh-menu-accordion"
+            type="button"
+            aria-expanded="false"
+            aria-controls="jsh-cbc-submenu">
+        <i class="fas fa-graduation-cap"></i>
+        <span>CBC Curriculum</span>
+        <i class="fas fa-chevron-down jsh-accordion-arrow"></i>
+    </button>
+
+    <div class="jsh-submenu" id="jsh-cbc-submenu" hidden>
+        <a href="cbc-chemistry.html#grade-10">
+            <span class="jsh-grade-badge grade-10">10</span>
+            Grade 10
+        </a>
+        <a href="cbc-chemistry.html#grade-11">
+            <span class="jsh-grade-badge grade-11">11</span>
+            Grade 11
+        </a>
+        <a href="cbc-chemistry.html#grade-12">
+            <span class="jsh-grade-badge grade-12">12</span>
+            Grade 12
+        </a>
+    </div>
+
+    <a href="Notes" class="jsh-menu-link">
+        <i class="fas fa-book-open"></i>
+        <span>Notes and Resources</span>
+        <i class="fas fa-chevron-right jsh-menu-arrow"></i>
+    </a>
+
+    <a href="#" class="jsh-menu-link">
+        <i class="fas fa-circle-play"></i>
+        <span>Video Lessons</span>
+        <i class="fas fa-chevron-right jsh-menu-arrow"></i>
+    </a>
+
+    <a href="#" class="jsh-menu-link">
+        <i class="fas fa-envelope"></i>
+        <span>Contact Us</span>
+        <i class="fas fa-chevron-right jsh-menu-arrow"></i>
+    </a>
+
+    <div class="jsh-menu-footer">
+        <span>JOSEPH SCIENCE HUB</span>
+        <small>LEARN · EXPLORE · EXCEL</small>
+    </div>
+
+</div>
+
+
+    <a href="cbc-chemistry.html#grade-10" class="jsh-grade-link">
+        <span class="jsh-grade-number">10</span>
+        <span>
+            <strong>Grade 10</strong>
+            <small>CBC learning resources</small>
+        </span>
+        <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="cbc-chemistry.html#grade-11" class="jsh-grade-link">
+        <span class="jsh-grade-number">11</span>
+        <span>
+            <strong>Grade 11</strong>
+            <small>CBC learning resources</small>
+        </span>
+        <i class="fas fa-chevron-right"></i>
+    </a>
+
+    <a href="cbc-chemistry.html#grade-12" class="jsh-grade-link">
+        <span class="jsh-grade-number">12</span>
+        <span>
+            <strong>Grade 12</strong>
+            <small>CBC learning resources</small>
+        </span>
+        <i class="fas fa-chevron-right"></i>
+    </a>
+</div>
+        </nav>
+
+        <!--Hero Section-->
+        <section class="hero">
+            <section class="hero-content">
+                <h1>Welcome to <span>Joseph Science Hub</span> </h1>
+                <p>
+                    Your gateway to the world of science. Explore, learn, and discover the wonders of physics, chemistry, and biology.</p>
+                <a href="Notes" class="btn">Get Started</a>
+                <!-- Subject Sections -->
+                <section class="subject-section">
+
+                    <h2>Explore Subjects</h2>
+                    <div class="subject-cards">
+                        <div class="subject-card">
+                            <i class="fas fa-atom"></i>
+                            
+                            
+                            <a href="physics.html"
+                             class="subject-link">
+                             <div class="card">
+                              <h3>Physics</h3>
+                              <p>Master mechanics, electricity,waves,optics and modern physics through simplified notes and practical examples.</p>
+                             <button>Learn More</button>
+                       
+                        </div>
+                         </a>
+                        <div class="subject-card">
+                            <i class="fas fa-flask"></i>
+                            <h3>Chemistry</h3>
+                            <p>Study organic,inorganic and physical chemistry with easy explanations,equations and laboratory experiments</p>
+                            <a href="chemistry.html" class="btn">Learn More</a>
+                        </div>
+                        <div class="subject-card">
+                            <i class="fas fa-dna"></i>
+                            <h3>Biology</h3>
+                            <p>Expore plants,animals,genetics,ecology and human physiology using diagrams and revision notes.</p>
+                            <a href="biology.html" class="btn">Learn More</a>
+                            <!--Why choose us-->
+                            <section class="why-us">
+                                <div class="section-title">
+                                    <span>WHY JOSEPH SCIENCE HUB?</span>
+                                    <h2>Everything You Need to learn science better</h2>
+                                    <p>
+                                        Learn,practice and revise in science with our comprehensive resources, interactive lessons, and expert guidance.
+                                    </p>
+                                </div>
+                                <div class="features-container">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-chalkboard-teacher"></i>
+                                        </div>
+                                        <i class="fas fa-book"></i>
+                                        <h3>Comprehensive Notes</h3>
+                                        <p>Clear and well organized notes designed to help you understand complex scientific concepts.
+                                        </p>
+                                </div>
+                                </div> class="feature-card">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-flask"></i>
+                                    </div>
+                                    <h3>Practical Learning</h3>
+                                    <p>Engage in hands-on experiments and simulations to reinforce your understanding of scientific principles.</p>
+                                    </div>
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-video"></i>
+                                        </div>
+                                        <h3>Video Lessons</h3>
+                                        <p>Access a library of video tutorials that explain complex topics in an easy-to-understand manner.</p>
+                                    </div>
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <h3>Revision and Quizzes</h3>
+                                        <p>Test your knowledge with our interactive quizzes and focus on areas that need improvement.</p>
+                                        </div>
+                                        </section>
+                                
+                                 
+                            </section>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </section>
+        <script src="script.js" defer></script>
+    </body>
+</html>

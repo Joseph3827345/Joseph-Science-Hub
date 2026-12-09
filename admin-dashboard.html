@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator Dashboard | Joseph Science Hub</title>
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>Joseph Science Hub</h2>
+                <p>Learning Management System</p>
+            </div>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="user-management.html">User Management</a>  
+                <a href="#">Manage Courses</a>
+                <a href="#">Teachers</a>
+                <a href="#">Students</a>
+                <a href="#">Parents</a>
+                <a href="#">Assignments</a>
+                <a href="#">Examinations</a>
+                <a href="#">Results & Reports</a>
+                <a href="#">Settings</a>
+            </nav>
+
+            <button id="logoutBtn">Sign Out</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Administrator Dashboard</h1>
+                    <p>Welcome to your learning management centre.</p>
+                </div>
+
+                <div class="admin-profile">
+                    <span>Administrator</span>
+                </div>
+            </header>
+
+            <section class="overview">
+                <h2>Overview</h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <h3>Total Students</h3>
+                        <p id="totalStudents">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Total Teachers</h3>
+                        <p id="totalTeachers">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Total Courses</h3>
+                        <p id="totalCourses">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Assignments</h3>
+                        <p id="totalAssignments">0</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="dashboard-section">
+                <h2>System Activity</h2>
+                <div class="content-panel">
+                    <p>Recent LMS activities will appear here.</p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="admin-dashboard.js"></script>
+
+</body>
+</html>

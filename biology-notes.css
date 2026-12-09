@@ -1,0 +1,144 @@
+.notes-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 22px 55px;
+}
+
+.notes-hero {
+    background: linear-gradient(120deg, #071d36, #075e54);
+    color: #ffffff;
+    padding: 45px 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.notes-label {
+    color: #a5e6d5;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.notes-hero h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 15px 0;
+}
+
+.notes-hero > p:not(.notes-label) {
+    line-height: 1.8;
+}
+
+.notes-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    background: #ffffff;
+    color: #075e54;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.notes-content {
+    padding-top: 38px;
+}
+
+.notes-content > h2 {
+    color: #071d36;
+    text-align: center;
+}
+
+.notes-intro {
+    text-align: center;
+    color: #58616c;
+    margin-bottom: 28px;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.notes-card {
+    display: block;
+    color: #374151;
+    text-decoration: none;
+    padding: 22px;
+    border: 1px solid #dfe7ec;
+    border-radius: 10px;
+    background: #ffffff;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.notes-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(7, 29, 54, 0.1);
+}
+
+.notes-card span {
+    font-size: 2rem;
+}
+
+.notes-card h3 {
+    color: #075e54;
+    margin-bottom: 8px;
+}
+
+.notes-card p {
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.notes-topic {
+    padding: 25px;
+    margin-top: 28px;
+    border: 1px solid #e0e7ed;
+    border-radius: 10px;
+    scroll-margin-top: 20px;
+}
+
+.notes-topic h2 {
+    color: #075e54;
+}
+
+.notes-topic h3 {
+    color: #071d36;
+}
+
+.notes-topic p,
+.notes-topic li {
+    line-height: 1.8;
+}
+
+.notes-topic li {
+    margin-bottom: 8px;
+}
+
+.notes-notice {
+    background: #eef7f4;
+    border-left: 5px solid #075e54;
+    padding: 22px;
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
+@media (max-width: 800px) {
+    .notes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .notes-container {
+        padding: 20px 14px 35px;
+    }
+
+    .notes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .notes-topic {
+        padding: 18px;
+    }
+}

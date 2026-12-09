@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practise Biology questions with Joseph Science Hub.">
+    <title>Biology Revision | Joseph Science Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="biology.css">
+    <link rel="stylesheet" href="biology-revision.css">
+</head>
+<body>
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="physics.html">Physics</a>
+            <a href="chemistry.html">Chemistry</a>
+            <a href="biology.html">Biology</a>
+        </nav>
+    </header>
+
+    <main class="revision-container">
+        <section class="revision-hero">
+            <p class="revision-label">JOSEPH SCIENCE HUB</p>
+            <h1>Biology Revision Centre</h1>
+            <p>
+                Test your understanding, practise scientific thinking
+                and improve your Biology examination skills.
+            </p>
+            <a href="#quiz" class="revision-button">Start Practice</a>
+        </section>
+
+        <section class="revision-content" id="quiz">
+            <h2>Biology Quick Quiz</h2>
+            <p class="revision-intro">
+                Answer all five questions and submit to see your score
+                and explanations.
+            </p>
+
+            <form id="biology-quiz">
+
+                <fieldset class="revision-question">
+                    <legend>1. What is the basic structural and functional unit of life?</legend>
+
+                    <label>
+                        <input type="radio" name="q1" value="a" required>
+                        Tissue
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="b">
+                        Cell
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="c">
+                        Organ
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="d">
+                        Organ system
+                    </label>
+
+                    <p class="question-feedback" id="feedback1"></p>
+                </fieldset>
+
+                <fieldset class="revision-question">
+                    <legend>2. Which organelle is the main site of aerobic respiration?</legend>
+
+                    <label>
+                        <input type="radio" name="q2" value="a" required>
+                        Ribosome
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="b">
+                        Nucleus
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="c">
+                        Mitochondrion
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="d">
+                        Vacuole
+                    </label>
+
+                    <p class="question-feedback" id="feedback2"></p>
+                </fieldset>
+
+                <fieldset class="revision-question">
+                    <legend>3. Which reagent is used to test for starch?</legend>
+
+                    <label>
+                        <input type="radio" name="q3" value="a" required>
+                        Benedict's solution
+                    </label>
+                    <label>
+                        <input type="radio" name="q3" value="b">
+                        Iodine solution
+                    </label>
+                    <label>
+                        <input type="radio" name="q3" value="c">
+                        Biuret reagent
+                    </label>
+                    <label>
+                        <input type="radio" name="q3" value="d">
+                        Ethanol
+                    </label>
+
+                    <p class="question-feedback" id="feedback3"></p>
+                </fieldset>
+
+                <fieldset class="revision-question">
+                    <legend>4. Which tissue transports water and mineral salts in flowering plants?</legend>
+
+                    <label>
+                        <input type="radio" name="q4" value="a" required>
+                        Phloem
+                    </label>
+                    <label>
+                        <input type="radio" name="q4" value="b">
+                        Epidermis
+                    </label>
+                    <label>
+                        <input type="radio" name="q4" value="c">
+                        Xylem
+                    </label>
+                    <label>
+                        <input type="radio" name="q4" value="d">
+                        Meristem
+                    </label>
+
+                    <p class="question-feedback" id="feedback4"></p>
+                </fieldset>
+
+                <fieldset class="revision-question">
+                    <legend>5. What is the net movement of water through a selectively permeable membrane called?</legend>
+
+                    <label>
+                        <input type="radio" name="q5" value="a" required>
+                        Diffusion
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="b">
+                        Respiration
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="c">
+                        Transpiration
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="d">
+                        Osmosis
+                    </label>
+
+                    <p class="question-feedback" id="feedback5"></p>
+                </fieldset>
+
+                <button type="submit" class="revision-button">
+                    Submit Answers
+                </button>
+
+                <button type="button" id="retry-quiz" class="revision-retry">
+                    Try Again
+                </button>
+
+            </form>
+
+            <section id="quiz-result" class="quiz-result" aria-live="polite" hidden>
+                <h2>Your Results</h2>
+                <p id="score-text"></p>
+                <p id="score-message"></p>
+            </section>
+        </section>
+
+        <section class="revision-resources">
+            <h2>Continue Learning</h2>
+            <div class="revision-links">
+                <a href="biology-notes.html">Biology Notes →</a>
+                <a href="biology-practicals.html">Practical Biology →</a>
+                <a href="biology.html">Biology Home →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="biology-footer">
+        <h3>Joseph Science Hub</h3>
+        <p>Making Science Understandable, One Concept at a Time.</p>
+        <p>&copy; 2026 Joseph Science Hub. All rights reserved.</p>
+    </footer>
+
+    <script src="biology-revision.js"></script>
+</body>
+</html>

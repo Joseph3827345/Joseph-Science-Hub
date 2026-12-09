@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CBC Chemistry | Joseph Science Hub</title>
+
+    <meta name="description"
+          content="Explore CBC Chemistry learning resources for Grades 10, 11 and 12 at Joseph Science Hub.">
+
+    <link rel="stylesheet" href="cbc-chemistry.css">
+    <script src="cbc-chemistry.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="cbc-header">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">⚗</span>
+            <span>
+                <strong>Joseph Science Hub</strong>
+                <small>CBC CHEMISTRY CENTRE</small>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="#grades">Grades</a>
+            <a href="#resources">Resources</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="cbc-hero">
+            <div class="hero-content">
+                <span class="eyebrow">KENYA SENIOR SCHOOL CURRICULUM</span>
+
+                <h1>Discover the Science<br>
+                    <span>Behind Everything.</span>
+                </h1>
+
+                <p>
+                    Explore Chemistry through clear notes, practical
+                    investigations, worked examples and interactive
+                    learning experiences designed for CBC learners.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#grades" class="btn btn-primary">
+                        Explore Grades
+                    </a>
+
+                    <a href="#resources" class="btn btn-outline">
+                        Learning Resources
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="atom-orbit orbit-one"></div>
+                <div class="atom-orbit orbit-two"></div>
+                <div class="atom-core">JSH</div>
+                <span class="science-label label-one">H₂O</span>
+                <span class="science-label label-two">pH</span>
+                <span class="science-label label-three">NaCl</span>
+            </div>
+        </section>
+
+        <!-- SEARCH -->
+        <section class="search-section">
+            <label for="topic-search">
+                Find your next Chemistry topic
+            </label>
+
+            <div class="search-box">
+                <span aria-hidden="true">⌕</span>
+                <input
+                    type="search"
+                    id="topic-search"
+                    placeholder="Search grades, topics or resources..."
+                    autocomplete="off">
+                <button type="button" id="search-button">
+                    Search
+                </button>
+            </div>
+
+            <p id="search-message" aria-live="polite"></p>
+        </section>
+
+        <!-- GRADE SELECTION -->
+        <section class="grades-section" id="grades">
+
+            <div class="section-heading">
+                <span class="eyebrow">YOUR LEARNING JOURNEY</span>
+                <h2>Choose Your Grade</h2>
+                <p>
+                    Three learning spaces. Three stages of scientific growth.
+                    Choose your current grade to get started.
+                </p>
+            </div>
+
+            <div class="grade-grid">
+
+                <!-- GRADE 10 -->
+                <article class="grade-card grade-10"
+                         data-search="grade 10 foundation discovery beginner chemistry">
+
+                    <div class="grade-card-top">
+                        <span class="grade-number">10</span>
+                        <span class="grade-symbol">01 / FOUNDATION</span>
+                    </div>
+
+                    <div class="grade-card-body">
+                        <span class="grade-tag">GRADE TEN</span>
+
+                        <h3>Build Your Foundation</h3>
+
+                        <p>
+                            Develop essential Chemistry knowledge,
+                            scientific skills and an understanding
+                            of matter and its transformations.
+                        </p>
+
+                        <div class="grade-features">
+                            <span>📘 Curriculum Notes</span>
+                            <span>🧪 Practical Activities</span>
+                            <span>✍️ Exercises</span>
+                        </div>
+
+                        <a href="#grade-10-resources"
+                           class="grade-link">
+                            Enter Grade 10 <span>→</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- GRADE 11 -->
+                <article class="grade-card grade-11"
+                         data-search="grade 11 application investigation intermediate chemistry">
+
+                    <div class="grade-card-top">
+                        <span class="grade-number">11</span>
+                        <span class="grade-symbol">02 / APPLICATION</span>
+                    </div>
+
+                    <div class="grade-card-body">
+                        <span class="grade-tag">GRADE ELEVEN</span>
+
+                        <h3>Explore Deeper</h3>
+
+                        <p>
+                            Strengthen your understanding through
+                            scientific investigation, chemical
+                            calculations and real-world applications.
+                        </p>
+
+                        <div class="grade-features">
+                            <span>📗 Curriculum Notes</span>
+                            <span>🔬 Investigations</span>
+                            <span>🧠 Problem Solving</span>
+                        </div>
+
+                        <a href="#grade-11-resources"
+                           class="grade-link">
+                            Enter Grade 11 <span>→</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- GRADE 12 -->
+                <article class="grade-card grade-12"
+                         data-search="grade 12 mastery advanced chemistry independent investigation">
+
+                    <div class="grade-card-top">
+                        <span class="grade-number">12</span>
+                        <span class="grade-symbol">03 / MASTERY</span>
+                    </div>
+
+                    <div class="grade-card-body">
+                        <span class="grade-tag">GRADE TWELVE</span>
+
+                        <h3>Master the Concepts</h3>
+
+                        <p>
+                            A dedicated space for advanced concepts,
+                            integrated scientific thinking and
+                            independent learning.
+                        </p>
+
+                        <div class="grade-features">
+                            <span>📙 Curriculum Notes</span>
+                            <span>🧬 Applied Chemistry</span>
+                            <span>🎯 Revision</span>
+                        </div>
+
+                        <a href="#grade-12-resources"
+                           class="grade-link">
+                            Enter Grade 12 <span>→</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- GRADE RESOURCE AREAS -->
+        <section class="grade-resources" id="resources">
+
+            <div class="section-heading">
+                <span class="eyebrow">LEARN AT YOUR OWN PACE</span>
+                <h2>Your Chemistry Resources</h2>
+                <p>
+                    Each grade will have its own curriculum-aligned
+                    topics, notes, activities and assessments.
+                </p>
+            </div>
+
+            <article class="resource-panel panel-10"
+                     id="grade-10-resources">
+                <div>
+                    <span class="panel-label">GRADE 10</span>
+                    <h3>Foundation & Discovery</h3>
+                    <p>
+                        Resources will be organised according to
+                        the Grade 10 Chemistry curriculum design.
+                    </p>
+                </div>
+                <div class="resource-actions">
+                    <a href="#grades" class="resource-link">
+                        Explore Grade 10 →
+                    </a>
+                </div>
+            </article>
+
+            <article class="resource-panel panel-11"
+                     id="grade-11-resources">
+                <div>
+                    <span class="panel-label">GRADE 11</span>
+                    <h3>Application & Investigation</h3>
+                    <p>
+                        A separate collection of Grade 11 curriculum
+                        topics, learning activities and assessments.
+                    </p>
+                </div>
+                <div class="resource-actions">
+                    <a href="#grades" class="resource-link">
+                        Explore Grade 11 →
+                    </a>
+                </div>
+            </article>
+
+            <article class="resource-panel panel-12"
+                     id="grade-12-resources">
+                <div>
+                    <span class="panel-label">GRADE 12</span>
+                    <h3>Mastery & Scientific Thinking</h3>
+                    <p>
+                        This space will follow the official Grade 12
+                        curriculum design once incorporated.
+                    </p>
+                </div>
+                <div class="resource-actions">
+                    <a href="#grades" class="resource-link">
+                        Explore Grade 12 →
+                    </a>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- LEARNING FEATURES -->
+        <section class="learning-section">
+            <div class="section-heading">
+                <span class="eyebrow">MORE THAN NOTES</span>
+                <h2>Learn. Practise. Understand.</h2>
+            </div>
+
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <span class="learning-icon">📚</span>
+                    <h3>Clear Notes</h3>
+                    <p>
+                        Understand concepts through structured
+                        explanations and worked examples.
+                    </p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="learning-icon">🧪</span>
+                    <h3>Practical Chemistry</h3>
+                    <p>
+                        Explore apparatus, procedures, observations,
+                        results and laboratory safety.
+                    </p>
+                </article>
+
+                <article class="learning-card">
+                    <span class="learning-icon">📝</span>
+                    <h3>Assess Your Learning</h3>
+                    <p>
+                        Test your understanding through exercises,
+                        application tasks and revision quizzes.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="cbc-footer">
+        <a href="index.html" class="footer-brand">
+            Joseph Science Hub
+        </a>
+
+        <p>
+            Making Science Understandable, One Concept at a Time.
+        </p>
+
+        <small>
+            © <span id="current-year"></span>
+            Joseph Science Hub. All rights reserved.
+        </small>
+    </footer>
+
+</body>
+</html>

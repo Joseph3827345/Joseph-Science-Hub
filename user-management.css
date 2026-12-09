@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172033;
+}
+
+.page-header {
+    background: #102a43;
+    color: white;
+    padding: 30px 7%;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: #cbd5e1;
+}
+
+.management-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.management-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.management-card h2 {
+    color: #102a43;
+    margin-bottom: 10px;
+}
+
+.management-card p {
+    margin-bottom: 22px;
+    color: #64748b;
+}
+
+#userForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#userForm label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+#userForm input,
+#userForm select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+#userForm input:focus,
+#userForm select:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+#userForm button {
+    margin-top: 15px;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#userForm button:hover {
+    background: #1d4ed8;
+}
+
+#statusMessage {
+    margin-top: 18px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .management-container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .management-card {
+        padding: 20px;
+    }
+}

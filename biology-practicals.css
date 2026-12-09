@@ -1,0 +1,261 @@
+/* PRACTICAL BIOLOGY HERO */
+
+.practical-hero {
+    background: linear-gradient(120deg, #071d36, #075e54);
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 7%;
+}
+
+.practical-hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.practical-label {
+    color: #16856f;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.practical-hero .practical-label {
+    color: #a5e6d5;
+}
+
+.practical-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    margin: 0 0 18px;
+}
+
+.practical-hero-content > p:not(.practical-label) {
+    max-width: 700px;
+    margin: 0 auto 28px;
+    line-height: 1.8;
+}
+
+/* BUTTONS */
+
+.practical-button,
+.practical-link {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: 0.25s ease;
+}
+
+.practical-button {
+    background: #ffffff;
+    color: #075e54;
+    padding: 13px 22px;
+}
+
+.practical-button:hover {
+    background: #dff5ee;
+    transform: translateY(-2px);
+}
+
+.practical-link {
+    color: #075e54;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.practical-link:hover {
+    color: #071d36;
+}
+
+/* MAIN CONTENT */
+
+.practical-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 22px;
+}
+
+.practical-heading {
+    max-width: 750px;
+    text-align: center;
+    margin: 0 auto 38px;
+}
+
+.practical-heading h2 {
+    color: #071d36;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    margin: 8px 0 12px;
+}
+
+.practical-heading > p:last-child {
+    color: #56616c;
+    line-height: 1.8;
+}
+
+/* RESOURCE CARDS */
+
+.practical-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.practical-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #ffffff;
+    border: 1px solid #e0e7ed;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(7, 29, 54, 0.06);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.practical-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(7, 29, 54, 0.12);
+}
+
+.practical-icon {
+    font-size: 2.3rem;
+    margin-bottom: 12px;
+}
+
+.practical-card h3 {
+    color: #075e54;
+    margin: 0 0 12px;
+    font-size: 1.2rem;
+}
+
+.practical-card p {
+    color: #505b68;
+    line-height: 1.8;
+    margin: 0 0 18px;
+    flex-grow: 1;
+}
+
+/* PRACTICAL TOPIC SECTIONS */
+
+.practical-topic {
+    margin-top: 30px;
+    padding: 28px;
+    border: 1px solid #e0e7ed;
+    border-radius: 10px;
+    scroll-margin-top: 20px;
+}
+
+.practical-topic h2 {
+    color: #075e54;
+    margin-top: 0;
+}
+
+.practical-topic h3 {
+    color: #071d36;
+}
+
+.practical-topic p,
+.practical-topic li {
+    color: #424e5a;
+    line-height: 1.8;
+}
+
+.practical-topic li {
+    margin-bottom: 8px;
+}
+
+/* FOOD TESTS TABLE */
+
+.practical-table-wrap {
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.practical-table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.practical-table-wrap th,
+.practical-table-wrap td {
+    text-align: left;
+    vertical-align: top;
+    padding: 13px;
+    border: 1px solid #dce5e9;
+    line-height: 1.6;
+}
+
+.practical-table-wrap th {
+    background: #075e54;
+    color: #ffffff;
+}
+
+.practical-table-wrap tbody tr:nth-child(even) {
+    background: #eef7f4;
+}
+
+.practical-note {
+    font-size: 0.95rem;
+    font-style: italic;
+}
+
+/* FINAL CALLOUT */
+
+.practical-callout {
+    margin-top: 35px;
+    padding: 30px;
+    border-left: 5px solid #075e54;
+    border-radius: 8px;
+    background: #eef7f4;
+}
+
+.practical-callout h2 {
+    color: #071d36;
+    margin-top: 0;
+}
+
+.practical-callout p {
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.practical-callout .practical-button {
+    background: #075e54;
+    color: #ffffff;
+}
+
+.practical-callout .practical-button:hover {
+    background: #043f39;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .practical-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .practical-hero {
+        padding: 48px 20px;
+    }
+
+    .practical-container {
+        padding: 35px 15px;
+    }
+
+    .practical-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .practical-card,
+    .practical-topic {
+        padding: 20px;
+    }
+
+    .practical-callout {
+        padding: 22px;
+    }
+}
