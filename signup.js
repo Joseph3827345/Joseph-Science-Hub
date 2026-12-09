@@ -43,6 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 email,
                 password,
                 options: {
+                    emailRedirectTo: `${window.location.origin}/index.html`,
                     data: {
                         full_name: fullName
                     }
