@@ -98,7 +98,7 @@ document.addEventListener("DOMContentLoaded", () => {
             showMessage("Signed in successfully!", "#15803d");
 
             // Redirect only after successful authentication.
-            window.location.href = "index.html";
+            window.location.href = "dashboard.html";
 
         } catch (error) {
             showMessage(
