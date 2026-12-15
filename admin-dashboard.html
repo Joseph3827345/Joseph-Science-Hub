@@ -9,6 +9,15 @@
 <body>
 
     <div class="dashboard-container">
+        <button id="adminMenuToggle" class="admin-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false">
+    <span class="hamburger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+    </span>
+</button>
 
         <aside class="sidebar">
             <div class="brand">
@@ -17,19 +26,22 @@
             </div>
 
            <nav>
-    <a href="#" class="active">Dashboard</a>
-    <a href="user-management.html">User Management</a>
-    <a href="#">Manage Courses</a>
-    <a href="#">Teachers</a>
-    <a href="#">Students</a>
-    <a href="#">Parents</a>
-    <a href="#">Assignments</a>
-    <a href="#">Examinations</a>
-    <a href="#">Results & Reports</a>
-    <a href="#">Settings</a>
-    <a href="admin.contact.messages.html">
-        <i class="fas fa-envelope"></i> Contact Messages
-    </a>
+   <a href="#" class="active">Dashboard</a>
+<a href="user-management.html">User Management</a>
+<a href="#">Manage Courses</a>
+<a href="#">Teachers</a>
+<a href="#">Students</a>
+<a href="#">Parents</a>
+<a href="#">Assignments</a>
+<a href="#">Examinations</a>
+<a href="#">Results & Reports</a>
+<a href="#">Settings</a>
+
+<a href="admin.contact.messages.html">
+    <i class="fas fa-envelope"></i>
+    <span>Contact Messages</span>
+    <span id="unreadMessagesBadge" class="notification-badge" hidden>0</span>
+</a>
 </nav>
 
             <button id="logoutBtn">Sign Out</button>
@@ -72,6 +84,12 @@
                         <h3>Assignments</h3>
                         <p id="totalAssignments">0</p>
                     </div>
+                    
+<a href="admin.contact.messages.html" class="stat-card"
+   style="text-decoration: none; color: inherit; display: block;">
+    <h3>Contact Enquiries</h3>
+    <p id="totalEnquiries">0</p>
+</a>
 
                 </div>
             </section>
@@ -82,6 +100,16 @@
                     <p>Recent LMS activities will appear here.</p>
                 </div>
             </section>
+
+            <section class="dashboard-section">
+    <h2>Recent Contact Enquiries</h2>
+    <div class="content-panel" id="recentEnquiries">
+        <p>Loading recent enquiries...</p>
+    </div>
+    <a href="admin.contact.messages.html">
+        View All Contact Messages
+    </a>
+</section>
 
         </main>
 

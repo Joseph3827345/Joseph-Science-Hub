@@ -95,10 +95,29 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            showMessage("Signed in successfully!", "#15803d");
+           showMessage("Signed in successfully!", "#15803d");
 
-            // Redirect only after successful authentication.
-            window.location.href = "dashboard.html";
+// Retrieve the signed-in user's role
+const { data: roleData, error: roleError } = await supabaseClient
+    .from("lms_user_roles")
+    .select("role")
+    .eq("user_id", data.user.id)
+    .maybeSingle();
+
+if (roleError) {
+    showMessage(
+        "Signed in, but unable to determine your user role: " + roleError.message,
+        "#b91c1c"
+    );
+    return;
+}
+
+// Redirect according to the assigned role
+if (roleData?.role === "admin") {
+    window.location.href = "admin-dashboard.html";
+} else {
+    window.location.href = "index.html";
+}
 
         } catch (error) {
             showMessage(

@@ -2,6 +2,45 @@
 // Administrator Dashboard
 
 const db = window.jsHubSupabase;
+// Administrator responsive navigation
+const adminMenuToggle = document.getElementById("adminMenuToggle");
+const adminSidebar = document.querySelector(".sidebar");
+
+adminMenuToggle.addEventListener("click", () => {
+    let isOpen;
+
+    if (window.innerWidth <= 768) {
+        adminSidebar.classList.toggle("active");
+        isOpen = adminSidebar.classList.contains("active");
+    } else {
+        adminSidebar.classList.toggle("collapsed");
+        isOpen = !adminSidebar.classList.contains("collapsed");
+    }
+
+    adminMenuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+// Close mobile menu after selecting a navigation link
+adminSidebar.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        if (window.innerWidth <= 768) {
+            adminSidebar.classList.remove("active");
+            adminMenuToggle.setAttribute("aria-expanded", "false");
+        }
+    });
+});
+
+   
+// Close mobile menu after selecting a navigation link
+adminSidebar.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        if (window.innerWidth <= 768) {
+            adminSidebar.classList.remove("active");
+            adminMenuToggle.setAttribute("aria-expanded", "false");
+            adminMenuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        }
+    });
+});
 
 async function loadDashboard() {
     try {
@@ -62,12 +101,71 @@ async function loadDashboard() {
 
         if (assignmentError) throw assignmentError;
 
+        // Count contact enquiries
+const { count: enquiries, error: enquiryError } = await db
+    .from("contact_messages")
+    .select("*", { count: "exact", head: true });
+
+if (enquiryError) throw enquiryError;
+
+// Count unread contact enquiries
+const { count: unreadMessages, error: unreadError } = await db
+    .from("contact_messages")
+    .select("*", { count: "exact", head: true })
+    .eq("status", "new");
+
+if (unreadError) throw unreadError;
+
         // Display database statistics
         document.getElementById("totalStudents").textContent = students ?? 0;
         document.getElementById("totalTeachers").textContent = teachers ?? 0;
         document.getElementById("totalCourses").textContent = courses ?? 0;
         document.getElementById("totalAssignments").textContent = assignments ?? 0;
+        document.getElementById("totalEnquiries").textContent = enquiries ?? 0;
+        // Update unread messages notification badge
+const unreadBadge = document.getElementById("unreadMessagesBadge");
 
+if (unreadBadge) {
+    unreadBadge.textContent = unreadMessages ?? 0;
+    unreadBadge.hidden = !unreadMessages;
+}
+
+        // Load the five most recent contact enquiries
+const { data: recentEnquiries, error: recentError } = await db
+    .from("contact_messages")
+    .select("full_name, subject, created_at, status")
+    .order("created_at", { ascending: false })
+    .limit(5);
+
+if (recentError) throw recentError;
+
+const recentContainer = document.getElementById("recentEnquiries");
+recentContainer.replaceChildren();
+
+if (recentEnquiries.length === 0) {
+    const emptyMessage = document.createElement("p");
+    emptyMessage.textContent = "No contact enquiries received yet.";
+    recentContainer.appendChild(emptyMessage);
+} else {
+    recentEnquiries.forEach(message => {
+        const item = document.createElement("div");
+        item.className = "recent-enquiry-item";
+
+        const heading = document.createElement("h3");
+        heading.textContent = message.subject;
+
+        const details = document.createElement("p");
+        details.textContent =
+            message.full_name + " | " +
+            new Date(message.created_at).toLocaleString();
+
+        const status = document.createElement("p");
+        status.textContent = "Status: " + message.status.toUpperCase();
+
+        item.append(heading, details, status);
+        recentContainer.appendChild(item);
+    });
+}
         console.log("Administrator dashboard loaded successfully.");
 
     } catch (error) {
