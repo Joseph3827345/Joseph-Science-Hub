@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Messages | Joseph Science Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        .messages-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .messages-header {
+            margin-bottom: 25px;
+        }
+
+        .messages-header h1 {
+            color: #2563eb;
+        }
+
+        .message-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .message-stat {
+            background: #101d32;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #2563eb;
+        }
+
+        .message-stat h3 {
+            color: #60a5fa;
+        }
+
+        .message-stat p {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .message-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .message-card {
+            background: #101d32;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #2563eb;
+            overflow-wrap: anywhere;
+        }
+
+        .message-card h3 {
+            color: #60a5fa;
+        }
+
+        .message-card p {
+            line-height: 1.6;
+        }
+
+        .message-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .message-actions button {
+            padding: 9px 14px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .status-new {
+            color: #fbbf24;
+        }
+
+        .status-read {
+            color: #60a5fa;
+        }
+
+        .status-replied {
+            color: #4ade80;
+        }
+
+        .message-empty {
+            padding: 30px;
+            text-align: center;
+            background: #101d32;
+            color: white;
+            border-radius: 10px;
+        }
+
+        .message-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .message-toolbar button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .message-toolbar .primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .message-toolbar .logout {
+            background: #dc2626;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="messages-container">
+
+    <header class="messages-header">
+        <h1>
+            <i class="fas fa-envelope-open-text"></i>
+            Contact Messages
+        </h1>
+
+        <p>Joseph Science Hub Administrator Panel</p>
+    </header>
+
+    <div class="message-toolbar">
+        <button class="primary" onclick="loadMessages()">
+            <i class="fas fa-sync"></i> Refresh
+        </button>
+
+        <button class="logout" id="logoutBtn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+    </div>
+
+    <section class="message-stats">
+
+        <div class="message-stat">
+            <h3>Total Messages</h3>
+            <p id="totalMessages">0</p>
+        </div>
+
+        <div class="message-stat">
+            <h3>New Messages</h3>
+            <p id="newMessages">0</p>
+        </div>
+
+        <div class="message-stat">
+            <h3>Read Messages</h3>
+            <p id="readMessages">0</p>
+        </div>
+
+        <div class="message-stat">
+            <h3>Replied</h3>
+            <p id="repliedMessages">0</p>
+        </div>
+
+    </section>
+
+    <h2>Visitor Enquiries</h2>
+
+    <div id="messageStatus" role="status"></div>
+<section id="messageList" class="message-list">
+        <p>Loading messages...</p>
+    </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="admin-contact-messages.js"></script>
+
+</body>
+</html>
