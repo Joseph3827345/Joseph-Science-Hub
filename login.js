@@ -112,21 +112,37 @@ if (roleError) {
     return;
 }
 
+// Check whether Administrator Login was requested
+const adminLoginRequested =
+    new URLSearchParams(window.location.search).get("mode") === "admin";
+
+// Restrict Administrator Login to administrators
+if (adminLoginRequested && roleData?.role !== "admin") {
+
+    await supabaseClient.auth.signOut();
+
+    showMessage(
+        "Access denied. Only administrators can use Administrator Login.",
+        "#b91c1c"
+    );
+
+    return;
+}
+
 // Redirect according to the assigned role
 if (roleData?.role === "admin") {
     window.location.href = "admin-dashboard.html";
 } else {
     window.location.href = "index.html";
 }
-
         } catch (error) {
             showMessage(
-                "Unable to connect. Check your internet connection and try again.",
+                "Unable to sign in. Check your internet connection and try again.",
                 "#b91c1c"
             );
         } finally {
             loginButton.disabled = false;
-            loginButton.textContent = "Sign In";
+            loginButton.textContent = "Sign in";
         }
     });
 });
